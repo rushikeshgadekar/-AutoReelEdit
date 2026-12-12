@@ -1,0 +1,20 @@
+# Python / venv
+venv/
+__pycache__/
+*.py[cod]
+
+# Node / HyperFrames dependencies
+hyperframes_engine/node_modules/
+
+# User media, renders, and caches
+clips/
+reference/
+music/
+luts/
+output/
+temp_segments/
+*.log
+
+# Editor / runtime
+.vscode/
+.github/

@@ -1,0 +1,9 @@
+{
+  "name": "autoreel-hyperframes-engine",
+  "private": true,
+  "version": "1.0.0",
+  "dependencies": {
+    "gsap": "^3.12.7",
+    "hyperframes": "0.9.107"
+  }
+}
